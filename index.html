@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SANSSES — Assessoria de Corrida | Transforme seu ritmo</title>
+  <meta name="description"
+    content="SANSSES — assessoria de corrida: treinos personalizados, planos escaláveis e acompanhamento profissional." />
+  <meta name="theme-color" content="#0B0B0B" />
+
+  <!-- SEO / Social -->
+  <link rel="canonical" href="https://seu-dominio.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SANSSES — Assessoria de Corrida" />
+  <meta property="og:description" content="Transforme seu ritmo — planos personalizados e coaching profissional." />
+  <meta property="og:image" content="assets/img/og-image-1200x630.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts (google) - display=swap e preconnect para performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;900&family=Inter:wght@300;400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilo.css" />
+  <link rel="preload" href="assets/img/hero-fallback.jpg" as="image" />
+</head>
+
+<body class="page">
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="cabecalho" role="banner">
+    <nav class="navbar container" role="navigation" aria-label="Navegação principal">
+      <a class="logo" href="index.html" aria-label="SANSSES — Início">
+        <svg width="160" height="40" viewBox="0 0 400 80" aria-hidden="true" focusable="false">
+          <rect width="400" height="80" fill="#0B0B0B"></rect>
+          <text x="12" y="56" font-family="Montserrat, sans-serif" font-size="48" fill="#6D071A">SANSSES</text>
+        </svg>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-controls="mainMenu" aria-expanded="false"
+        aria-label="Abrir menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+      <ul id="mainMenu" class="menu" role="menubar">
+        <li role="none"><a role="menuitem" href="#sobre">Sobre</a></li>
+        <li role="none"><a role="menuitem" href="#planos">Planos</a></li>
+        <li role="none"><a role="menuitem" href="#eventos">Eventos</a></li>
+        <li role="none"><a role="menuitem" href="#blog">Blog</a></li>
+        <li role="none"><a role="menuitem cta" href="#contato">Quero treinar</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="main" role="main">
+    <section id="hero" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline poster="assets/img/hero-fallback.jpg">
+          <source src="assets/video/hero-loop.webm" type="video/webm" />
+          <source src="assets/video/hero-loop.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-body container" data-reveal>
+        <h1 class="hero-title">Transforme seu ritmo</h1>
+        <p class="hero-sub">Treinamento personalizado, suporte técnico e comunidade que te leva mais longe.</p>
+        <div class="hero-ctas">
+          <a class="btn btn--primary" href="#planos">Conheça os planos</a>
+          <a class="btn btn--outline" href="#contato">Agende avaliação</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre container" aria-labelledby="sobreTitle" data-reveal>
+      <h2 id="sobreTitle">Sobre nós</h2>
+      <p>A <strong>SANSSES</strong> é uma assessoria de corrida dedicada a transformar atletas de forma séria e
+        consistente: treinos cientificamente planejados, acompanhamento individual e foco em performance sustentável.
+      </p>
+    </section>
+
+    <!-- Planos -->
+    <section id="planos" class="planos container" aria-labelledby="planosTitle" data-reveal>
+      <h2 id="planosTitle">Nossos Planos</h2>
+      <p class="muted">Escolha a cadência que combina com você, com segurança, progressão e resultado comprovados.</p>
+      <div class="grid grid--planos">
+        <article class="card plano plano--starter" aria-labelledby="planoStarter">
+          <h3 id="planoStarter">Iniciante — 8 sem</h3>
+          <p>3x/sem, introdução à técnica e progressão segura.</p>
+          <a class="btn btn--ghost" href="#contato">Assinar</a>
+        </article>
+
+        <article class="card plano plano--growth destaque" aria-labelledby="planoGrowth">
+          <span class="badge">Mais vendido</span>
+          <h3 id="planoGrowth">Progresso — 12 sem</h3>
+          <p>5x/sem, periodização e feedback semanal.</p>
+          <a class="btn btn--primary" href="#contato">Assinar</a>
+        </article>
+
+        <article class="card plano plano--pro" aria-labelledby="planoPro">
+          <h3 id="planoPro">Performance — 24 sem</h3>
+          <p>Treinos diários, planilha personalizada e suporte avançado.</p>
+          <a class="btn btn--ghost" href="#contato">Assinar</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Eventos -->
+    <section id="eventos" class="eventos container" aria-labelledby="eventosTitle" data-reveal>
+      <h2 id="eventosTitle">Próximos Eventos</h2>
+      <ul class="lista-eventos">
+        <li><strong>CIRCUITO MARANHENSE E PIAUIENSE DE CORRIDA</strong> — 28/09/2025, Parnaíba</li>
+        <li><strong></strong>Corrida Pet Solidária — 19/10/2025, Parnaíba</li>
+      </ul>
+    </section>
+
+    <!-- Depoimentos (carrossel simples acessível) -->
+    <section class="testimonials container" aria-labelledby="testTitle" data-reveal>
+      <h2 id="testTitle">O que nossos atletas dizem</h2>
+
+      <div class="carousel" id="testCarousel" aria-roledescription="carousel">
+        <div class="carousel-slides" role="group" aria-live="polite">
+          <blockquote class="testimonial">
+            <p>“De iniciante a meia-maratonista — treino claro, mensurável e motivador.”</p>
+            <footer>— Marina, Fortaleza</footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>“Feedbacks semanais mudaram minha consistência. Recomendo!”</p>
+            <footer>— Igor, São Paulo</footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>“Equipe técnica e atenção ao detalhe. Resultado real.”</p>
+            <footer>— Lucas, Recife</footer>
+          </blockquote>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn prev" aria-label="Anterior">◀</button>
+          <button class="carousel-btn next" aria-label="Próximo">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog preview -->
+    <section id="blog" class="blog container" aria-labelledby="blogTitle" data-reveal>
+      <h2 id="blogTitle">Do nosso blog</h2>
+      <div class="grid grid--blog">
+        <article class="post-card">
+          <img src="planilha.jpg" alt="Como montar um treino de 8 semanas" loading="lazy">
+          <h3><a href="blog.html#post-1">Como montar um treino de 8 semanas</a></h3>
+          <p class="excerpt">Estratégias para progressão segura e resultado real em 2 meses.</p>
+        </article>
+
+        <article class="post-card">
+          <img src="frutas.jpg" alt="Alimentação para treino" loading="lazy">
+          <h3><a href="blog.html#post-2">Alimentação para treinos de médio volume</a></h3>
+          <p class="excerpt">O que priorizar em treinos de 5–6 sessões por semana.</p>
+        </article>
+
+        <article class="post-card">
+          <img src="recu.jpg" alt="Recuperação ativa" loading="lazy">
+          <h3><a href="blog.html#post-3">Recuperação ativa e sono</a></h3>
+          <p class="excerpt">Como otimizar adaptações e reduzir risco de lesão.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato container" aria-labelledby="contatoTitle" data-reveal>
+      <h2 id="contatoTitle">Entre em contato</h2>
+
+      <form id="contactForm" class="form-contato" action="https://formspree.io/f/your-form-id" method="POST" novalidate>
+        <div class="campo">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" required>
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+
+        <div class="campo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+        </div>
+
+        <!-- Honeypot anti-spam (visually hidden) -->
+        <label class="visually-hidden" for="hp">Se você é humano, deixe este campo vazio</label>
+        <input class="visually-hidden" id="hp" name="_honey" type="text" autocomplete="off">
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary">Enviar</button>
+          <small class="form-note">Ao enviar, você concorda com nossa <a href="privacy.html">Política de
+              Privacidade</a>.</small>
+        </div>
+
+        <div id="formStatus" class="form-status" aria-live="polite"></div>
+      </form>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="rodape" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="brand">
+        <strong>SANSSES</strong>
+        <p>Assessoria de corrida — força, elegância e performance.</p>
+      </div>
+
+      <nav aria-label="Links úteis" class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#planos">Planos</a>
+        <a href="#contato">Contato</a>
+        <a href="privacy.html">Política de Privacidade</a>
+      </nav>
+
+      <div class="contact-info">
+        <p>Email: <a href="mailto:contato@sansses.com">contato@sansses.com</a></p>
+        <p>Fortaleza, BR</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <small>&copy; 2025 SANSSES. Todos os direitos reservados.</small>
+      <!-- Map embed placeholder - substitua a src com seu embed do Google Maps -->
+      <div class="map" aria-hidden="true">
+        <iframe title="Localização SANSSES" src="https://www.google.com/maps/embed?pb=!1m18" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script defer src="js/script.js"></script>
+  <noscript>
+    <style>
+      .hero-video {
+        display: none
+      }
+
+      .hero-overlay {
+        opacity: 0.65
+      }
+    </style>
+  </noscript>
+</body>
+
+</html>
